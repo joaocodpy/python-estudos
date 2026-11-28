@@ -1,7 +1,21 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=220&section=header&text=Joao%20%7C%20Python&fontSize=40&fontColor=ffffff&fontAlignY=55&desc=Learning%20%7C%20Building%20%7C%20Improving&descAlignY=75&descSize=15&stroke=8B5CF6&strokeWidth=3" />
+<table>
+<tr>
+<td align="center" bgcolor="#6D28D9">
+
+<br>
+
+# João | Python
+
+<sub>Learning • Building • Improving</sub>
+
+<br><br>
+
+</td>
+</tr>
+</table>
 
 </div>
 
