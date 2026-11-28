@@ -1,7 +1,6 @@
-
 <div align="center">
 
-<img src="./header.svg" width="450" alt="João | Python" />
+<img src="card.svg" alt="João | Python" />
 
 </div>
 
