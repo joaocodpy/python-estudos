@@ -1,71 +1,8 @@
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=180&section=header&text=Joao%20%7C%20Python&fontSize=40&fontColor=ffffff&fontAlignY=50&desc=Learning%20%7C%20Building%20%7C%20Improving&descAlignY=70&descSize=15" />
-
-</div>
-
-<div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Consolas&size=18&duration=3000&pause=1000&color=8B949E&center=true&vCenter=true&width=600&lines=Python+Learner;Exploring+programming+fundamentals;Turning+ideas+into+code)](https://git.io/typing-svg)
-
-</div>
-
----
-
-<div align="center">
-
-### `About me`
-
-</div>
-
-I'm currently focused on learning **Python**, developing my programming logic and building a strong foundation through practice and personal projects.
-
-I use GitHub to document my progress, experiment with new ideas and share projects as I evolve in programming.
-
----
-
-<div align="center">
-
-### `Tech & Learning`
-
-<img src="https://skillicons.dev/icons?i=python&theme=dark" />
-
-<br>
-
-<sub>Currently focused on Python and programming fundamentals.</sub>
-
-</div>
-
----
-
-### `My repositories`
-
-- [python-estudos](https://github.com/Joacodpy/python-estudos) — Python exercises, studies and programming practice.
-
----
-
-### `My goals`
-
-- Build practical projects with Python
-- Improve my problem-solving skills
-- Write cleaner and more organized code
-- Expand my programming knowledge over time
-
----
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Joacodpy&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Joacodpy&layout=compact&theme=github_dark&hide_border=true" />
-
-</div>
-
----
-
-<div align="center">
-
-<sub>Building my knowledge one project at a time.</sub>
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=800&size=14&duration=1800&pause=100000&repeat=false&color=4C8DFF&background=0D1117&width=880&height=56&center=false&vCenter=true&lines=%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0PYTHON%20%C2%B7%20LEARNING%20%C2%B7%20BUILDING" alt="PYTHON · LEARNING · BUILDING"/><br/>
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=800&size=84&duration=1800&pause=100000&repeat=false&color=FFFFFF&background=0D1117&width=880&height=110&center=false&vCenter=true&lines=%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0Jo%C3%A3o" alt="João"/><br/>
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=24&duration=1800&pause=100000&repeat=false&color=F0F6FC&background=0D1117&width=880&height=46&center=false&vCenter=true&lines=%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0Learning%20Python%2C%20one%20project%20at%20a%20time." alt="Learning Python, one project at a time."/><br/>
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=1800&pause=100000&repeat=false&color=8B949E&background=0D1117&width=880&height=56&center=false&vCenter=true&lines=%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0%C2%A0Aprendendo%20Python%2C%20um%20projeto%20de%20cada%20vez." alt="Aprendendo Python, um projeto de cada vez."/>
 
 </div>
