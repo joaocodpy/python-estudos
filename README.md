@@ -1,83 +1,58 @@
+# João | Python Developer in Progress
 
-<div align="center">
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Status-Learning-2ea44f?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Focus-Programming-30363d?style=for-the-badge" />
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1510,50:123b27,100:0b1510&height=170&section=header&text=JO%C3%83O&fontSize=58&fontColor=ffffff&fontAlignY=42&animation=fadeIn" width="100%"/>
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=15&duration=3500&pause=1000&color=65D69A&center=true&vCenter=true&width=600&lines=Python+Developer+in+Progress;Building+projects+and+expanding+knowledge;Learning+%7C+Creating+%7C+Improving" />
-
-<br/><br/>
-
-[GitHub](https://github.com/joaocodpy) &nbsp;·&nbsp;
-[Python Studies](https://github.com/joaocodpy/python-estudos)
-
-</div>
+<p align="center">
+  <em>Transformando conhecimento em código, uma linha de cada vez.</em>
+</p>
 
 ---
 
-## 01. Sobre mim | About me
+## Sobre mim
 
-**PT**
+Olá! Sou João, estudante de programação com foco em Python e desenvolvimento de software.
 
-Olá, sou João. Tenho interesse em tecnologia e desenvolvimento de software, com foco em Python.
+Estou construindo minha trajetória na tecnologia, aprofundando meus conhecimentos em lógica de programação, resolução de problemas e desenvolvimento de projetos práticos.
 
-Atualmente, estou aprofundando meus conhecimentos em lógica de programação, fundamentos da linguagem e construção de projetos práticos.
+Acredito que a evolução acontece através da prática, da curiosidade e da construção constante.
 
-Meu objetivo é transformar aprendizado em experiência, desenvolver soluções e construir uma carreira sólida na área de tecnologia.
+## Minha jornada com Python
 
-**EN**
+Atualmente, estou desenvolvendo minha base em:
 
-Hello, I'm João. I'm interested in technology and software development, with a focus on Python.
+- Fundamentos da linguagem Python
+- Lógica de programação
+- Variáveis e tipos de dados
+- Estruturas condicionais
+- Laços de repetição
+- Funções e organização de código
+- Desenvolvimento de pequenos projetos
 
-I'm currently expanding my knowledge of programming logic, Python fundamentals and practical project development.
-
-My goal is to turn learning into experience, build solutions and develop a solid career in technology.
-
----
-
-## 02. Tecnologias | Technologies
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,git,github,vscode&theme=dark" />
-
-</div>
-
----
-
-## 03. Projetos selecionados | Selected projects
+## Projetos
 
 ### Python Studies
+Repositório dedicado aos meus estudos, exercícios e projetos desenvolvidos durante minha evolução com Python.
 
-`PYTHON` · `PROGRAMMING`
+[Ver repositório →](https://github.com/joaocodpy/python-estudos)
 
-**PT:** Repositório dedicado aos meus estudos, exercícios e experimentos com Python, registrando minha evolução na programação.
+### GitHub Profile
+Meu espaço de apresentação, projetos e evolução na programação.
 
-**EN:** Repository dedicated to my Python studies, exercises and experiments, documenting my progress in programming.
-
-[Explorar projeto / Explore project →](https://github.com/joaocodpy/python-estudos)
-
----
-
-## 04. Atividade | GitHub Activity
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=joaocodpy&show_icons=true&hide_border=true&bg_color=00000000&title_color=65D69A&icon_color=65D69A&text_color=9CA3AF&hide_title=false" height="155" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaocodpy&layout=compact&hide_border=true&bg_color=00000000&title_color=65D69A&text_color=9CA3AF" height="155" />
-
-</div>
+[Ver repositório →](https://github.com/joaocodpy/joaocodpy)
 
 ---
 
-<div align="center">
+## Objetivo
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1510,50:123b27,100:0b1510&height=100&section=footer" width="100%"/>
+Construir uma carreira sólida em desenvolvimento Python, evoluindo continuamente minhas habilidades técnicas e transformando ideias em soluções funcionais.
 
-**JOÃO** 
+---
 
-<sub>Python Development · Continuous Learning · Software Engineering</sub>
-
-</div>
+<p align="center">
+  <strong>João · Python Development</strong><br/>
+  <sub>Learning • Building • Improving</sub>
+</p>
