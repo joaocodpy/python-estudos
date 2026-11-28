@@ -1,4 +1,4 @@
-opa pegue este codigo de uma olhada deixe dentro dele azul escuro e as bordas redondas e analise para ver se voce fez certo me mande o codigo em readme para uma pagina profissional ok \<br>\<br>\
+\<br>\<br>\
 \
 \<div align="center">\
 \
