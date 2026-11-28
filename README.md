@@ -3,15 +3,15 @@
 
 <div align="center">
 
-<table align="center" width="520" bgcolor="#0B1F3A" border="0" cellpadding="10" cellspacing="0" style="border-radius: 18px; overflow: hidden;">
+<table align="center" width="520" bgcolor="#0B1F3A" border="0" cellpadding="12" cellspacing="0" style="border-radius: 18px; overflow: hidden;">
 <tr>
 <td align="center" bgcolor="#0B1F3A" style="border-radius: 18px;">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&amp;color=0B1F3A&amp;height=125&amp;section=header&amp;text=%20Jo%C3%A3o%20%7C%20Python%20&amp;fontSize=38&amp;fontColor=ffffff&amp;fontAlignY=43&amp;desc=Learning%20%7C%20Building%20%7C%20Improving&amp;descAlignY=67&amp;descSize=14" alt="João | Python" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&amp;color=0B1F3A&amp;height=180&amp;section=header&amp;text=%20Jo%C3%A3o%20%7C%20Python%20&amp;fontSize=40&amp;fontColor=ffffff&amp;fontAlignY=50&amp;desc=Learning%20%7C%20Building%20%7C%20Improving&amp;descAlignY=70&amp;descSize=15" alt="João | Python" />
 
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Consolas&amp;size=17&amp;duration=3000&amp;pause=1000&amp;color=FFFFFF&amp;center=true&amp;vCenter=true&amp;width=390&amp;height=38&amp;lines=Python+Learner;Exploring+programming+fundamentals;Turning+ideas+into+code" alt="Typing SVG" />
-</a>
+<br>
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Consolas&size=18&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=400&height=55&lines=Python+Learner;Exploring+programming+fundamentals;Turning+ideas+into+code)](https://git.io/typing-svg)
 
 </td>
 </tr>
