@@ -1,85 +1,113 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=180&color=0:101820,100:163c32&text=JOÃO&fontColor=ffffff&fontSize=55&fontAlignY=42&desc=PYTHON%20DEVELOPER%20%7C%20BUILDING%20THE%20FUTURE&descSize=13&descAlignY=65&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=190&color=0:0b1110,50:10251d,100:0b1110&text=JOÃO&fontColor=ffffff&fontSize=64&fontAlignY=43&desc=PYTHON%20DEVELOPER&descSize=16&descColor=55d69e&descAlignY=68" width="100%"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=3FBF83&center=true&vCenter=true&width=550&lines=Hello%2C+welcome+to+my+GitHub!;Python+%7C+Programming+%7C+Technology;Always+learning.+Always+building." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3000&pause=1200&color=55D69E&center=true&vCenter=true&width=500&lines=Building+with+Python.;Learning+through+real+projects.;Turning+ideas+into+code." />
+
+<br/><br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=flat-square&logo=github&logoColor=55d69e)](https://github.com/joaocodpy)
+[![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=55d69e)](https://www.python.org/)
 
 </div>
 
----
+<br/>
 
-## 👨‍💻 About me
+## 01 — Introduction
 
-I'm João, a programming enthusiast focused on **Python development**.
+**Hello, I'm João.**
 
-Currently building my foundation in programming, exploring new concepts and turning what I learn into practical projects.
+I'm a programming enthusiast focused on Python development and software creation.
 
-I believe in continuous improvement, clean code and learning through practice.
+I enjoy exploring technology, understanding how things work and transforming ideas into practical solutions.
 
-- 🐍 Main focus: Python
-- 🧠 Currently studying: Programming logic and software development
-- 💻 Interested in: Automation, software and technology
-- 🎯 Goal: Grow as a Python developer and build meaningful projects
+My journey is built around consistency, curiosity and continuous improvement.
 
----
+<br/>
 
-## ⚡ Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,git,github,vscode&theme=dark" />
-
-</div>
-
----
-
-## 📂 Featured Projects
+## 02 — What I'm working on
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🐍 Python Studies
+**01 / Programming**
 
-Exercises, experiments and practical projects developed throughout my Python learning journey.
-
-[Explore repository →](https://github.com/joaocodpy/python-estudos)
+Developing my knowledge of Python, programming logic and problem-solving.
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 💻 Developer Journey
+**02 / Development**
 
-My personal developer profile, documenting my progress, interests and projects in technology.
+Building practical projects and improving my ability to write organized code.
 
-[Explore repository →](https://github.com/joaocodpy/joaocodpy)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**03 / Technology**
+
+Exploring tools, concepts and technologies in software development.
+
+</td>
+<td width="50%" valign="top">
+
+**04 / Growth**
+
+Continuously learning and preparing for new challenges in technology.
 
 </td>
 </tr>
 </table>
 
----
+<br/>
 
-## 📊 GitHub Overview
+## 03 — Technology
 
-<div align="center">
+<div align="left">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=joaocodpy&show_icons=true&hide_border=true&bg_color=0d1117&title_color=3fbf83&icon_color=3fbf83&text_color=c9d1d9&rank_icon=github" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaocodpy&layout=compact&hide_border=true&bg_color=0d1117&title_color=3fbf83&text_color=c9d1d9" />
+<img src="https://skillicons.dev/icons?i=python,git,github,vscode&theme=dark" />
 
 </div>
 
+<br/>
+
+## 04 — Selected projects
+
+<a href="https://github.com/joaocodpy/python-estudos">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=joaocodpy&repo=python-estudos&theme=transparent&hide_border=true&title_color=55d69e&icon_color=55d69e" />
+</a>
+
+<br/>
+
+## 05 — GitHub activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-stats.vercel.app/api?username=joaocodpy&show_icons=true&hide_border=true&bg_color=0d1117&title_color=55d69e&icon_color=55d69e&text_color=c9d1d9&rank_icon=github" />
+
+<br/>
+
+<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaocodpy&layout=compact&hide_border=true&bg_color=0d1117&title_color=55d69e&text_color=c9d1d9" />
+
+</div>
+
+<br/>
+
 ---
 
 <div align="center">
 
-### Building. Learning. Evolving.
+**JOÃO · PYTHON DEVELOPMENT**
 
-*Every project is another step forward.*
+<sub>Building skills. Creating projects. Moving forward.</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=65&section=footer&color=0:163c32,100:101820" width="100%" />
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=55&color=0:10251d,100:0b1110&section=footer" width="100%"/>
 
 </div>
