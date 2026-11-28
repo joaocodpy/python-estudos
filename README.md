@@ -39,14 +39,9 @@ I use GitHub to document my progress, experiment with new ideas and share projec
 
 ---
 
-### `Currently studying`
+### `My repositories`
 
-- Programming logic
-- Variables and data types
-- Conditional statements
-- Loops and iterations
-- Functions
-- Python projects and practical exercises
+- [python-estudos](https://github.com/Joacodpy/python-estudos) — Python exercises, studies and programming practice.
 
 ---
 
@@ -61,9 +56,9 @@ I use GitHub to document my progress, experiment with new ideas and share projec
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=SEUUSUARIO&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
+<img src="https://github-readme-stats.vercel.app/api?username=Joacodpy&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEUUSUARIO&layout=compact&theme=github_dark&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Joacodpy&layout=compact&theme=github_dark&hide_border=true" />
 
 </div>
 
