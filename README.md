@@ -3,11 +3,11 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&amp;color=0B1F3A&amp;height=180&amp;section=header&amp;text=%20Jo%C3%A3o%20%7C%20Python%20&amp;fontSize=40&amp;fontColor=ffffff&amp;fontAlignY=50&amp;desc=Learning%20%7C%20Building%20%7C%20Improving&amp;descAlignY=70&amp;descSize=15" alt="João | Python" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&color=0:35145F,100:7138B8&height=180&section=header&text=Jo%C3%A3o%20%7C%20Python&fontSize=40&fontColor=ffffff&fontAlignY=40&desc=Learning%20%7C%20Building%20%7C%20Improving&descAlignY=65&descSize=15&animation=twinkling&stroke=A78BFA&strokeWidth=1" alt="João | Python" />
 
 <br>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Consolas&size=18&duration=3000&pause=1000&color=993399&center=true&vCenter=true&width=400&height=55&lines=Python+Learner;Exploring+programming+fundamentals;Turning+ideas+into+code)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Consolas&size=18&duration=3000&pause=1000&color=C4B5FD&center=true&vCenter=true&width=500&height=65&lines=Aprendendo+Python;Learning+Python;Explorando+a+programacao;Exploring+programming;Transformando+ideias+em+codigo;Turning+ideas+into+code)](https://git.io/typing-svg)
 
 </div>
 
@@ -15,50 +15,67 @@
 
 <div align="center">
 
-### `About me`
+### `About me | Sobre mim`
 
 </div>
 
-I'm currently focused on learning **Python**, developing my programming logic and building a strong foundation through practice and personal projects.
+🇧🇷 Atualmente estou focado em aprender **Python**, desenvolver minha lógica de programação e construir uma base sólida por meio de estudos, práticas e projetos pessoais.
 
-I use GitHub to document my progress, experiment with new ideas and share projects as I evolve in programming.
+🇺🇸 I'm currently focused on learning **Python**, developing my programming logic and building a strong foundation through studies, practice and personal projects.
+
+🇧🇷 Utilizo o GitHub para documentar minha evolução, experimentar novas ideias e compartilhar projetos enquanto avanço na programação.
+
+🇺🇸 I use GitHub to document my progress, experiment with new ideas and share projects as I grow in programming.
 
 ---
 
 <div align="center">
 
-### `Tech & Learning`
+### `Tech & Learning | Tecnologia e Aprendizado`
 
-<img src="https://skillicons.dev/icons?i=python&amp;theme=dark" alt="Python" />
+<img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" />
 
 <br>
 
-<sub>Currently focused on Python and programming fundamentals.</sub>
+<sub>🇧🇷 Atualmente focado em Python e fundamentos da programação.</sub>
+
+<br>
+
+<sub>🇺🇸 Currently focused on Python and programming fundamentals.</sub>
 
 </div>
 
 ---
 
-### `My repositories`
+### `My repositories | Meus repositórios`
 
-- [python-estudos](https://github.com/joaocodpy/python-estudos/tree/main) — Python exercises, studies and programming practice.
+- [python-estudos](https://github.com/joaocodpy/python-estudos/tree/main) — 🇧🇷 Exercícios, estudos e práticas de programação em Python.
+
+- [python-estudos](https://github.com/joaocodpy/python-estudos/tree/main) — 🇺🇸 Python exercises, studies and programming practice.
 
 ---
 
-### `My goals`
+### `My goals | Meus objetivos`
 
-- Build practical projects with Python
-- Improve my problem-solving skills
-- Write cleaner and more organized code
-- Expand my programming knowledge over time
+🇧🇷
+- Desenvolver projetos práticos com Python.
+- Melhorar minhas habilidades de resolução de problemas.
+- Escrever códigos mais limpos e organizados.
+- Expandir meus conhecimentos em programação.
+
+🇺🇸
+- Build practical projects with Python.
+- Improve my problem-solving skills.
+- Write cleaner and more organized code.
+- Expand my programming knowledge.
 
 ---
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=joaocodpy&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;rank_icon=github" alt="GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api?username=joaocodpy&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub Stats" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaocodpy&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true" alt="Top Languages" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaocodpy&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
 
 </div>
 
@@ -66,6 +83,10 @@ I use GitHub to document my progress, experiment with new ideas and share projec
 
 <div align="center">
 
-<sub>Building my knowledge one project at a time.</sub>
+<sub>🇧🇷 Construindo meu conhecimento, um projeto de cada vez.</sub>
+
+<br>
+
+<sub>🇺🇸 Building my knowledge, one project at a time.</sub>
 
 </div>
