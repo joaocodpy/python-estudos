@@ -1,3 +1,76 @@
-<a href="https://github.com/joaocodpy">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:101a33,60:0d1117,100:1a1236&height=300&section=header&text=João&fontSize=84&fontColor=ffffff&fontAlign=9&fontAlignY=46&desc=Learning%20Python%20%C2%B7%20Aprendendo%20Python&descSize=24&descAlign=9&descAlignY=68&descColor=9ec5ff&stroke=30363d&strokeWidth=2" width="100%" alt="João — Learning Python"/>
-</a>
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=180&section=header&text=Joao%20%7C%20Python&fontSize=40&fontColor=ffffff&fontAlignY=50&desc=Learning%20%7C%20Building%20%7C%20Improving&descAlignY=70&descSize=15" />
+
+</div>
+
+<div align="center">
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Consolas&size=18&duration=3000&pause=1000&color=8B949E&center=true&vCenter=true&width=600&lines=Python+Learner;Exploring+programming+fundamentals;Turning+ideas+into+code)](https://git.io/typing-svg)
+
+</div>
+
+---
+
+<div align="center">
+
+### `About me`
+
+</div>
+
+I'm currently focused on learning **Python**, developing my programming logic and building a strong foundation through practice and personal projects.
+
+I use GitHub to document my progress, experiment with new ideas and share projects as I evolve in programming.
+
+---
+
+<div align="center">
+
+### `Tech & Learning`
+
+<img src="https://skillicons.dev/icons?i=python&theme=dark" />
+
+<br>
+
+<sub>Currently focused on Python and programming fundamentals.</sub>
+
+</div>
+
+---
+
+### `Currently studying`
+
+- Programming logic
+- Variables and data types
+- Conditional statements
+- Loops and iterations
+- Functions
+- Python projects and practical exercises
+
+---
+
+### `My goals`
+
+- Build practical projects with Python
+- Improve my problem-solving skills
+- Write cleaner and more organized code
+- Expand my programming knowledge over time
+
+---
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=SEUUSUARIO&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEUUSUARIO&layout=compact&theme=github_dark&hide_border=true" />
+
+</div>
+
+---
+
+<div align="center">
+
+<sub>Building my knowledge one project at a time.</sub>
+
+</div>
