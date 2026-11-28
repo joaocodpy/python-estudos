@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rounded&color=6D28D9&width=340&height=100&section=header&text=Jo%C3%A3o%20%7C%20Python&fontSize=40&fontColor=ffffff&fontAlignY=50" />
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=6D28D9&width=280&height=100&section=header&text=Jo%C3%A3o%20%7C%20Python&fontSize=40&fontColor=ffffff&fontAlignY=50" />
 
 </div>
 
