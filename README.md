@@ -3,15 +3,15 @@
 
 <div align="center">
 
-<table align="center" width="520" height="280" bgcolor="#2B145D" border="0" cellpadding="16" cellspacing="0" style="border-radius: 18px; overflow: hidden;">
+<table align="center" width="520" height="260" bgcolor="#35145F" border="0" cellpadding="14" cellspacing="0" style="border-radius: 18px; overflow: hidden; border: none;">
 <tr>
-<td align="center" valign="middle" bgcolor="#2B145D" style="border-radius: 18px;">
+<td align="center" valign="middle" bgcolor="#35145F" style="border-radius: 18px; border: none;">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&color=0:2B145D,100:6D28D9&height=170&section=header&text=%20Jo%C3%A3o%20%7C%20Python%20&fontSize=40&fontColor=ffffff&fontAlignY=45&desc=Learning%20%7C%20Building%20%7C%20Improving&descAlignY=68&descSize=15&animation=twinkling&stroke=BCA7FF&strokeWidth=1" alt="João | Python" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&amp;color=0:35145F,50:54258D,100:7138B8&amp;height=145&amp;section=header&amp;text=%20Jo%C3%A3o%20%7C%20Python%20&amp;fontSize=40&amp;fontColor=ffffff&amp;fontAlignY=45&amp;desc=Learning%20%7C%20Building%20%7C%20Improving&amp;descAlignY=68&amp;descSize=15&amp;animation=twinkling&amp;stroke=A78BFA&amp;strokeWidth=1" alt="João | Python" />
 
 <br>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Consolas&size=18&duration=3000&pause=1000&color=C4B5FD&center=true&vCenter=true&width=400&height=55&lines=Python+Learner;Exploring+programming+fundamentals;Turning+ideas+into+code)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Consolas&size=18&duration=3000&pause=1000&color=C4B5FD&center=true&vCenter=true&width=440&height=55&lines=Python+Learner;Exploring+programming+fundamentals;Turning+ideas+into+code)](https://git.io/typing-svg)
 
 </td>
 </tr>
@@ -35,7 +35,7 @@ I use GitHub to document my progress, experiment with new ideas and share projec
 
 ### `Tech & Learning`
 
-<img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" />
+<img src="https://skillicons.dev/icons?i=python&amp;theme=dark" alt="Python" />
 
 <br>
 
@@ -62,9 +62,9 @@ I use GitHub to document my progress, experiment with new ideas and share projec
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=joaocodpy&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api?username=joaocodpy&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;rank_icon=github" alt="GitHub Stats" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaocodpy&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaocodpy&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true" alt="Top Languages" />
 
 </div>
 
