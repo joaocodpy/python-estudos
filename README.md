@@ -1,13 +1,12 @@
-
 <br><br>
 
 <div align="center">
 
-<table align="center" bgcolor="#0969DA" border="0" cellpadding="12" cellspacing="0" style="border-radius: 18px; overflow: hidden;">
+<table align="center" bgcolor="#0A2A66" border="0" cellpadding="12" cellspacing="0" style="border-radius: 18px; overflow: hidden;">
 <tr>
-<td align="center" bgcolor="#0969DA" style="border-radius: 18px;">
+<td align="center" bgcolor="#0A2A66" style="border-radius: 18px;">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&color=0969DA&height=180&section=header&text=%20Jo%C3%A3o%20%7C%20Python%20&fontSize=40&fontColor=ffffff&fontAlignY=50&desc=Learning%20%7C%20Building%20%7C%20Improving&descAlignY=70&descSize=15" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&color=0A2A66&height=180&section=header&text=%20Jo%C3%A3o%20%7C%20Python%20&fontSize=40&fontColor=ffffff&fontAlignY=50&desc=Learning%20%7C%20Building%20%7C%20Improving&descAlignY=70&descSize=15" />
 
 <br>
 
