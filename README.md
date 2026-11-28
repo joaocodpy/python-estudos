@@ -1,8 +1,17 @@
+
 <div align="center">
 
-<img width="700" src="https://capsule-render.vercel.app/api?type=soft&color=6D28D9&height=180&section=header&text=%20Jo%C3%A3o%20%7C%20Python%20&fontSize=40&fontColor=ffffff&fontAlignY=50&desc=Learning%20%7C%20Building%20%7C%20Improving&descAlignY=70&descSize=15" />
-<br>
-<img width="700" src="https://readme-typing-svg.demolab.com?font=Consolas&size=18&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=700&height=50&lines=Python+Learner;Exploring+programming+fundamentals;Turning+ideas+into+code" />
+<table align="center" border="0" cellpadding="8" cellspacing="0">
+<tr>
+<td align="center" bgcolor="#6D28D9">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&color=6D28D9&height=180&section=header&text=%20Jo%C3%A3o%20%7C%20Python%20&fontSize=40&fontColor=ffffff&fontAlignY=50&desc=Learning%20%7C%20Building%20%7C%20Improving&descAlignY=70&descSize=15&textBg=true" />
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Consolas&size=18&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Python+Learner;Exploring+programming+fundamentals;Turning+ideas+into+code)](https://git.io/typing-svg)
+
+</td>
+</tr>
+</table>
 
 </div>
 
