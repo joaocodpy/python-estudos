@@ -1,107 +1,165 @@
 
-<br><br>
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&amp;color=7C3AED&amp;height=180&amp;section=header&amp;text=%20Jo%C3%A3o%20%7C%20Python%20&amp;fontSize=40&amp;fontColor=ffffff&amp;fontAlignY=50&amp;desc=Learning%20%7C%20Building%20%7C%20Improving&amp;descAlignY=70&amp;descSize=15&amp;animation=fadeIn" alt="João | Python" />
-
-</div>
-
----
-
-<div align="center">
-
-### `About Me | Sobre Mim`
-
-</div>
-
-🇧🇷 Sou estudante de programação, atualmente focado no aprendizado de **Python**, no desenvolvimento da lógica de programação e na construção de uma base sólida em tecnologia.
-
-🇺🇸 I'm a programming student currently focused on **Python**, developing programming logic and building a strong foundation in software development.
-
-I use GitHub to document my learning journey, explore new concepts and share personal projects as I continue improving my skills.
-
-Utilizo o GitHub para registrar minha evolução, explorar novos conceitos e compartilhar projetos pessoais enquanto desenvolvo minhas habilidades.
-
----
-
-<div align="center">
-
-### `Python & Technologies | Python e Tecnologias`
-
-<img src="https://skillicons.dev/icons?i=python&amp;theme=dark" alt="Python" />
-
-</div>
-
-**🇧🇷 Python**
-
-Python é uma linguagem de programação versátil, conhecida por sua sintaxe simples e legibilidade. É utilizada em áreas como automação, desenvolvimento de software, análise de dados e inteligência artificial.
-
-Meu foco atual é dominar seus fundamentos, desenvolver o raciocínio lógico e transformar conhecimentos teóricos em prática.
-
-**🇺🇸 Python**
-
-Python is a versatile programming language known for its simplicity and readability. It is widely used in automation, software development, data analysis and artificial intelligence.
-
-My current focus is on mastering its fundamentals, improving problem-solving skills and turning theoretical knowledge into practical experience.
-
----
-
-### `What I'm Learning | O que estou aprendendo`
-
-- 🇧🇷 Fundamentos da linguagem Python.
-- 🇺🇸 Python programming fundamentals.
-- 🇧🇷 Lógica de programação e resolução de problemas.
-- 🇺🇸 Programming logic and problem-solving.
-- 🇧🇷 Organização e estruturação de código.
-- 🇺🇸 Code organization and structure.
-
----
-
-### `Featured Project | Projeto em Destaque`
-
-**[python-estudos](https://github.com/joaocodpy/python-estudos)**
-
-🇧🇷 Repositório dedicado aos meus estudos, exercícios e práticas de programação em Python.
-
-🇺🇸 Repository dedicated to my Python studies, exercises and programming practice.
-
----
-
-### `My Goals | Meus Objetivos`
-
-🇧🇷
-- Desenvolver projetos próprios e funcionais.
-- Aprimorar minha lógica e organização de código.
-- Explorar novas tecnologias e ferramentas.
-- Evoluir constantemente como desenvolvedor.
-
-🇺🇸
-- Build independent and functional projects.
-- Improve programming logic and code quality.
-- Explore new technologies and tools.
-- Continuously grow as a developer.
-
----
-
-<div align="center">
-
-### `GitHub Statistics | Estatísticas do GitHub`
-
-<img src="https://github-readme-stats.vercel.app/api?username=joaocodpy&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;rank_icon=github" alt="GitHub Statistics" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaocodpy&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true" alt="Most Used Languages" />
-
-</div>
-
----
-
-<div align="center">
-
-<sub>🇧🇷 Construindo conhecimento, um projeto de cada vez.</sub>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:0D1117,50:241044,100:6D28D9&height=210&section=header&text=Jo%C3%A3o%20%7C%20Python&fontSize=42&fontColor=ffffff&fontAlignY=40&desc=PROGRAMMING%20%7C%20LEARNING%20%7C%20BUILDING&descAlignY=65&descSize=14&animation=fadeIn" alt="João | Python" />
 
 <br>
 
-<sub>🇺🇸 Building knowledge, one project at a time.</sub>
+<img src="https://img.shields.io/badge/Python-Learning-7C3AED?style=for-the-badge&logo=python&logoColor=white" alt="Python Learning" />
+<img src="https://img.shields.io/badge/Focus-Programming-181717?style=for-the-badge&logo=github&logoColor=white" alt="Programming" />
+<img src="https://img.shields.io/badge/Status-Developing-6D28D9?style=for-the-badge" alt="Developing" />
+
+</div>
+
+---
+
+<div align="center">
+
+## `01. About Me | Sobre Mim`
+
+**🇧🇷 Português**
+
+Sou estudante de programação, atualmente dedicado ao aprendizado de Python e ao desenvolvimento de habilidades fundamentais em tecnologia. Meu objetivo é construir uma base sólida em programação, aprimorar meu raciocínio lógico e transformar conhecimentos em projetos práticos.
+
+**🇺🇸 English**
+
+I'm a programming student currently dedicated to learning Python and developing fundamental skills in technology. My goal is to build a strong programming foundation, improve my logical thinking and turn knowledge into practical projects.
+
+</div>
+
+---
+
+## `02. Focus Areas | Áreas de Estudo`
+
+<table align="center">
+<tr>
+<td width="33%" align="center" valign="top">
+
+<img src="https://skillicons.dev/icons?i=python&theme=dark" width="45" alt="Python" />
+
+### Python Development
+
+🇧🇷 Fundamentos, sintaxe, estruturas de dados e desenvolvimento de projetos.
+
+🇺🇸 Fundamentals, syntax, data structures and project development.
+
+</td>
+<td width="33%" align="center" valign="top">
+
+<img src="https://img.icons8.com/fluency/96/flow-chart.png" width="45" alt="Programming Logic" />
+
+### Programming Logic
+
+🇧🇷 Desenvolvimento do raciocínio lógico e resolução de problemas.
+
+🇺🇸 Logical thinking development and problem-solving.
+
+</td>
+<td width="33%" align="center" valign="top">
+
+<img src="https://skillicons.dev/icons?i=github&theme=dark" width="45" alt="GitHub" />
+
+### Project Building
+
+🇧🇷 Prática, organização de código e construção de projetos pessoais.
+
+🇺🇸 Practice, code organization and personal project development.
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+## `03. Technologies | Tecnologias`
+
+<img src="https://skillicons.dev/icons?i=python,github,vscode&theme=dark" alt="Python, GitHub and VS Code" />
+
+<br><br>
+
+<img src="https://img.shields.io/badge/Python-Currently%20Learning-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python currently learning" />
+
+</div>
+
+---
+
+## `04. Featured Project | Projeto em Destaque`
+
+<div align="center">
+
+<a href="https://github.com/joaocodpy/python-estudos">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=joaocodpy&repo=python-estudos&theme=tokyonight&hide_border=true" alt="Python Estudos Repository" />
+</a>
+
+</div>
+
+**🇧🇷 Python Estudos**
+
+Repositório dedicado ao aprendizado de Python, com exercícios, experimentos e práticas para desenvolver minhas habilidades de programação.
+
+**🇺🇸 Python Studies**
+
+A repository dedicated to learning Python through exercises, experiments and practical coding activities to improve my programming skills.
+
+---
+
+## `05. Development Goals | Objetivos`
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🇧🇷 Português
+
+- Dominar os fundamentos de Python.
+- Desenvolver projetos funcionais.
+- Aprimorar lógica de programação.
+- Aprender novas tecnologias.
+- Escrever código organizado e legível.
+
+</td>
+<td width="50%" valign="top">
+
+### 🇺🇸 English
+
+- Master Python fundamentals.
+- Build functional projects.
+- Improve programming logic.
+- Learn new technologies.
+- Write clean and readable code.
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+## `06. GitHub Analytics | Estatísticas`
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=joaocodpy&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaocodpy&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:241044,100:6D28D9&height=2&section=footer" width="100%" alt="" />
+
+<br>
+
+**🇧🇷 Construindo conhecimento. Desenvolvendo ideias. Evoluindo constantemente.**
+
+**🇺🇸 Building knowledge. Developing ideas. Growing continuously.**
+
+<br>
+
+<sub>JOÃO | PYTHON • 2026</sub>
 
 </div>
