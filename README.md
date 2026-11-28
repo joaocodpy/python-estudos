@@ -1,21 +1,7 @@
 
-<br><br>
-
 <div align="center">
 
-<table align="center" bgcolor="#0969DA" border="0" cellpadding="12" cellspacing="0" style="border-radius: 18px; overflow: hidden;">
-<tr>
-<td align="center" bgcolor="#0969DA" style="border-radius: 18px;">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&color=0969DA&height=180&section=header&text=%20Jo%C3%A3o%20%7C%20Python%20&fontSize=40&fontColor=ffffff&fontAlignY=50&desc=Learning%20%7C%20Building%20%7C%20Improving&descAlignY=70&descSize=15" />
-
-<br>
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Consolas&size=18&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=400&height=55&lines=Python+Learner;Exploring+programming+fundamentals;Turning+ideas+into+code)](https://git.io/typing-svg)
-
-</td>
-</tr>
-</table>
+<img src="./header.svg" width="450" alt="João | Python" />
 
 </div>
 
