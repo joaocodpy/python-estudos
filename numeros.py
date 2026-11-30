@@ -7,4 +7,6 @@ print('multiplicação', multiplicacao)
 print('porcentagem', porcentagem)
 print('sinal de menos', menos)
 
+
+
 #code review-codigo revisado funcionando corretamente
