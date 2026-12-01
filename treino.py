@@ -41,3 +41,5 @@ while(True):
   for SYSTEM_ENGAGED_SYS_BROKEN in range(200):
    sleep(0.01)
    print('SYSTEM_ENGAGED_SYS_BROKEN')
+ else:
+  print('opção inesistente')
