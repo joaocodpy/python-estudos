@@ -35,31 +35,8 @@ Mais do que armazenar códigos, este espaço representa minha evolução: cada a
 | Repetição | `for` e `while` |
 | Estruturas de dados | Listas e manipulação de elementos |
 | Funções | Criação e reutilização de código |
-| Prática | Exercícios e pequenos programas |
 
 </div>
-
-## Prática em Python
-
-Alguns dos conceitos explorados neste repositório:
-
-```python
-# Entrada de dados
-nome = input("Digite seu nome: ")
-
-# Condicionais
-if nome:
-    print(f"Olá, {nome}!")
-else:
-    print("Nome não informado.")
-
-# Listas
-projetos = []
-
-projetos.append("Primeiro projeto")
-
-print(projetos)
-```
 
 ## Tecnologias e ferramentas
 
@@ -72,21 +49,7 @@ print(projetos)
 - **Python:** linguagem principal dos estudos.
 - **Visual Studio Code:** ambiente de desenvolvimento.
 - **Git:** controle de versão.
-- **GitHub:** armazenamento e acompanhamento da evolução dos códigos.
-
-## Filosofia de aprendizado
-
-Acredito que aprender programação vai muito além de assistir aulas ou copiar códigos.
-
-É necessário escrever, testar, errar, entender os problemas e encontrar soluções.
-
-Meu processo de aprendizado é baseado em:
-
-- Aprender novos conceitos.
-- Aplicar o conhecimento na prática.
-- Desenvolver raciocínio lógico.
-- Entender os erros e corrigi-los.
-- Construir uma base sólida para projetos futuros.
+- **GitHub:** armazenamento e acompanhamento dos códigos.
 
 ## Como executar
 
@@ -107,14 +70,6 @@ Execute um arquivo Python:
 ```bash
 python primeiro_programa.py
 ```
-
-## Evolução contínua
-
-Este repositório está em constante desenvolvimento.
-
-Novos exercícios, códigos e conhecimentos serão adicionados conforme avanço nos estudos e exploro novas possibilidades com Python.
-
-O objetivo é construir uma base cada vez mais sólida em programação e transformar aprendizado em experiência prática.
 
 ---
 
