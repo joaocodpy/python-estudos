@@ -1,3 +1,4 @@
+
 from time import sleep
 while(True):
  print('====================================')
@@ -35,9 +36,9 @@ while(True):
   print('\033[32m     ██████     ████   ██  ██      ██\033[32m')
   print('[1] text spam')
 
- y = int(input('escolha uma opção para usar o sistema: '))
+ escolha = int(input('digite 1 para text spam: '))
 
- if(y == 1):
+ if(escolha == 1):
   for SYSTEM_FULL_SYS_BROKEN in range(200):
    sleep(0.01)
    print('SYSTEM_FULL_SYS_BROKEN')
