@@ -124,3 +124,5 @@ while(True):
  break
 else:
  print('Opção invalida. Tente novamente')
+
+#funcionando e pronto para uso
