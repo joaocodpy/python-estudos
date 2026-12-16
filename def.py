@@ -1,9 +1,5 @@
-def minha_funcao():
-    print('Esse é meu primeiro def em python')
-
-minha_funcao()
-
-def deef():
-    print(1 + 2)
-    return
-deef()
+def mais():
+    n1 = int(input('Digite o primeiro numero: '))
+    n2 = int(input('Digite o segundo numero: '))
+    print(n1 + n2)
+mais()
